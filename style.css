@@ -1,0 +1,87 @@
+body {
+  font-family: "Segoe UI", Arial;
+  background: #f4f6fb;
+  padding: 30px;
+}
+
+.report-card {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.subtitle {
+  margin-top: 4px;
+  color: #777;
+}
+
+.score-badge {
+  background: linear-gradient(#2fb34a, #6edb4c);
+  padding: 18px 28px;
+  border-radius: 50px;
+  color: white;
+  text-align: center;
+}
+
+.score-badge .label {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.score-badge h2 {
+  margin: 5px 0 0;
+  font-size: 28px;
+}
+
+.section-title {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.skill {
+  margin-bottom: 18px;
+}
+
+.skill-title {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.bar {
+  height: 12px;
+  background: #ddd;
+  border-radius: 30px;
+}
+
+.fill {
+  height: 12px;
+  border-radius: 30px;
+}
+
+.green { background: #63c35b; }
+.yellow { background: #f5b33b; }
+.red { background: #e05050; }
+
+.feedback-box {
+  background: #f6f9ff;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #e2e6ff;
+}
+
+#feedback {
+  font-size: 15px;
+  color: #444;
+}
